@@ -294,3 +294,100 @@ button {
   padding: 6px 10px;
   font-size: 13px;
 }
+/* ===== NEW: history (past countdowns) ===== */
+button.secondary {
+  background: #687b8f;
+}
+
+.view-banner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  align-items: center;
+  max-width: 600px;
+  margin: 12px auto 0;
+  padding: 8px 14px;
+  background: #fffbe6;
+  color: #222;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.view-banner[hidden] {
+  display: none;
+}
+
+/* While looking at a saved countdown, hide the editing controls */
+body.viewing .settings,
+body.viewing #goalForm {
+  display: none;
+}
+
+body.viewing .day {
+  cursor: default;
+}
+
+#history {
+  max-width: 600px;
+  margin: 30px auto 40px;
+  padding: 0 14px;
+  color: #c8ced8;
+  text-align: left;
+}
+
+#history h3 {
+  margin: 0 0 8px;
+  font-size: 16px;
+}
+
+#historyEmpty {
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+#historyEmpty[hidden] {
+  display: none;
+}
+
+#historyList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#historyList li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  background: rgb(255 255 255 / 8%);
+  border-radius: 8px;
+}
+
+#historyList li.active {
+  outline: 2px solid #8ec5ff;
+}
+
+#historyList .h-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+#historyList small {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+#historyList button {
+  padding: 4px 12px;
+  font-size: 13px;
+}
+
+#historyList .goal-del {
+  padding: 0 6px;
+}

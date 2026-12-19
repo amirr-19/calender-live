@@ -13,6 +13,14 @@
     <label>Total days <input type="number" id="totalDays" min="1" max="366" value="45" /></label>
     <label>Start date <input type="date" id="startDate" /></label>
     <button id="applyBtn">Apply</button>
+    <!-- NEW: save this countdown to history and start fresh -->
+    <button id="finishBtn" class="secondary">Finish &amp; save</button>
+  </div>
+
+  <!-- NEW: shown while you look at a saved countdown -->
+  <div id="viewBanner" class="view-banner" hidden>
+    <span id="viewTitle"></span>
+    <button id="backBtn">Back to current</button>
   </div>
 
   <div class="info-row">
@@ -47,6 +55,13 @@
       </form>
     </aside>
   </div>
+
+  <!-- NEW: past countdowns you finished -->
+  <section id="history">
+    <h3>Past countdowns</h3>
+    <p id="historyEmpty">Nothing saved yet. Press "Finish &amp; save" when a countdown ends.</p>
+    <ul id="historyList"></ul>
+  </section>
 
   <!-- NEW: Supabase library, loaded before our script -->
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
